@@ -1,40 +1,24 @@
 # User Stories
-<!--
-A user story describes ONE thing a user wants to do, from their point of view.
-Write 3–5 stories using this format:
 
-As a [type of user], I want to [do something] so that [I get this benefit].
+### Feature: Bible Story Library & Reading
+US1: As a learner, I want to read a short Bible story so that I can understand what happened in it.
 
-Tips:
-- Give each story an ID (US1, US2...). You'll use these IDs in acceptance-criteria.md.
-- One action per story. If you see "and" in the middle, split it into two stories.
-- The "so that" part is the reason. If you can't think of one, you may not need that feature.
-- Put your most important story first. That's the one you'll build first.
+US2: As a learner, I want to search for a story by keyword so that I can find it quickly.
 
-Example:
-US1: As a customer, I want to see today's menu with prices so that I can decide what to order.
+US3: As a learner, I want to filter stories by category so that I can browse only the part of the Bible I am interested in.
 
-US - User Story
--->
+### Feature: Quizzes & Rewards
+US1: As a learner, I want to take a quiz after reading a story so that I can check what I learned.
 
-### Feature: 
-US1:
+US2: As a learner, I want to see right away if my answer is correct so that I can learn from my mistakes.
 
-US2:
+US3: As a learner, I want to earn XP for finishing a story so that I feel rewarded for learning.
 
-US3:
+US4: As a learner, I want to unlock badges for my achievements so that I can see how far I have come.
 
-### Feature: 
-US1:
+### Feature: Progress & Daily Habit
+US1: As a returning learner, I want to see my progress on a dashboard so that I know what to do next.
 
-US2:
+US2: As a returning learner, I want to keep a daily streak so that I have a reason to come back every day.
 
-US3:
-
-### Feature:
-US1:
-
-US2:
-
-US3:
-
+US3: As a learner, I want to save a story as a favorite so that I can find it again easily.
