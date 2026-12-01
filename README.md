@@ -26,4 +26,4 @@ Learners read a Bible story and then take a quiz on it, with instant feedback an
 - Christine Joy Dona – project lead (AI assisted)
 
 ## Live Link
-(Add your GitHub Pages link once deployed)
+https://cristine20250373.github.io/final-project-IT232026/
